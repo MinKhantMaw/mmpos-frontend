@@ -1,0 +1,15 @@
+{
+  "breadcrumb": "Breadcrumb",
+  "pagination": "Pagination",
+  "previous": "Previous",
+  "next": "Next",
+  "loading": "Loading",
+  "search": "Search",
+  "close": "Close",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "empty": "No results",
+  "error": "Something went wrong",
+  "retry": "Try again",
+  "notifications": "Notifications"
+}

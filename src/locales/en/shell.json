@@ -1,0 +1,58 @@
+{
+  "brand": "Orbit POS",
+  "home": "Home",
+  "start": "Getting started",
+  "welcome": "Welcome to Orbit POS",
+  "intro": "Your store workspace is ready. Open the terminal or explore the tools for {{store}}.",
+  "open": "Open POS terminal",
+  "quick": "Quick access",
+  "soon": "This workspace is not available yet.",
+  "missing": "Page not found",
+  "missingDetail": "The page you requested doesn’t exist.",
+  "back": "Back to home",
+  "navigation": "Main navigation",
+  "toggle": "Toggle navigation",
+  "skip": "Skip to content",
+  "find": "Search pages",
+  "store": "Current store",
+  "stores": { "downtown": "Yangon Downtown", "hledan": "Hledan Centre", "mandalay": "Mandalay Central" },
+  "manager": "Store manager",
+  "profile": "Profile",
+  "signOut": "Sign out",
+  "demo": "Demo only. You’re still signed in.",
+  "language": "Language",
+  "en": "English",
+  "my": "မြန်မာ",
+  "dark": "Switch to dark mode",
+  "light": "Switch to light mode",
+  "unread": "{{total}} unread",
+  "shortcut": "Ctrl K",
+  "readAll": "Mark all as read",
+  "messages": {
+    "welcome": "Welcome to your store workspace.",
+    "store": "Switch stores from the header.",
+    "language": "English and Myanmar are available."
+  },
+  "groups": {
+    "main": "Main", "catalog": "Catalog", "inventory": "Inventory", "purchasing": "Purchasing",
+    "customers": "Customers", "transactions": "Transactions", "finance": "Finance",
+    "analytics": "Analytics", "administration": "Administration"
+  },
+  "nav": {
+    "dashboard": "Dashboard", "pos": "POS Terminal", "sales": "Sales History",
+    "products": "Products", "categories": "Categories", "stock": "Stock Overview",
+    "transfers": "Stock Transfers", "adjustments": "Stock Adjustments", "suppliers": "Suppliers",
+    "orders": "Purchase Orders", "receiving": "Stock Receiving", "purchases": "Purchase History",
+    "customers": "Customer List", "returns": "Returns", "exchanges": "Exchanges", "refunds": "Refunds",
+    "expenses": "Expenses", "cash": "Cash Management", "reports": "Reports", "users": "Users",
+    "roles": "Roles & Permissions", "settings": "Settings"
+  },
+  "shortcuts": {
+    "products": "Browse your product catalog",
+    "stock": "Check stock across your store",
+    "sales": "Find previous transactions",
+    "customers": "Explore your customer directory",
+    "orders": "Track orders from suppliers",
+    "reports": "Explore store performance"
+  }
+}
