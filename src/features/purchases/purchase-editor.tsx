@@ -118,7 +118,8 @@ function DraftEditor({ order }: { order?: PurchaseOrder }) {
           !items.some(item => item.productId === row.id)) || items.some(item => !item.productId)}
           onClick={() => append({ productId: '', quantity: '1', unitCost: '' })}><Plus />{t('addItem')}</Button>
       </div>
-      {!fields.length && <EmptyState title={t(activeProducts.length ? 'itemsRequired' : 'noProducts')} />}
+      {!fields.length && (!activeProducts.length || !itemError) &&
+        <EmptyState title={t(activeProducts.length ? 'itemsRequired' : 'noProducts')} />}
       {fields.map((row, index) => {
         const item = items[index]
         const product = activeProducts.find(option => option.id === item?.productId)
