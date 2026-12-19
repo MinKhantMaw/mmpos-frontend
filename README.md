@@ -52,6 +52,10 @@ For deployment, configure the web server to serve `index.html` for client-side r
 
 ## Local development
 
+The root package declares npm workspaces for future applications (`apps/*`)
+and shared packages (`packages/*`). There are no child workspaces yet.
+The frontend still runs from the repository root using the root lockfile.
+
 Run `npm ci` on a fresh checkout, then `npm run dev` to start Vite.
 The setup was checked with Node.js 22 and npm 10.
 
