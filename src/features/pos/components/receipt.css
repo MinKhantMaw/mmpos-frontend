@@ -1,0 +1,27 @@
+@media print {
+  body:has(.pos-receipt) > :not(.pos-receipt),
+  .pos-receipt [data-slot="dialog-close"],
+  .pos-receipt [data-slot="dialog-footer"] {
+    display: none !important;
+  }
+
+  body:has(.pos-receipt), .pos-receipt {
+    position: static !important;
+    overflow: visible !important;
+    max-height: none;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0;
+    translate: none;
+    transform: none;
+    border: none;
+    box-shadow: none;
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+
+  .pos-receipt [data-slot="dialog-description"] {
+    color: inherit;
+  }
+}
